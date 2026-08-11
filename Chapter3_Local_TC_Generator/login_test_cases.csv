@@ -1,0 +1,26 @@
+﻿Test ID,Description,Pre-conditions,Steps,Expected Result,Priority
+TC1,Valid Login,User has a valid account and knows password,"Enter correct username, enter correct password, click login button",Successful login with no error messages displayed,High
+TC2,Invalid Password,User has a valid account but enters incorrect password,"Enter correct username, enter incorrect password, click login button","Error message: ""Invalid password"" displayed",High
+TC3,Exceeded Attempts,User has reached maximum login attempts for account,Enter multiple invalid passwords consecutively,"Account locked with error message: ""Too many failed login attempts""",Medium
+TC4,Lockout Period,Account is locked after excessive failed login attempts,"Enter multiple incorrect passwords, wait 30 minutes",Account becomes unlockable until next reset time,High
+TC5,Recovery Link,User clicks on forgot password link,"Click ""Forgot Password"", enter email address for recovery",Email with reset link sent to provided address,Medium
+TC6,Invalid Recovery Link,Enter wrong recovery token or invalid link,Click expired or incorrect recovery token,"Error message: ""Invalid recovery token"" displayed",High
+TC7,Password Reset,User resets password via recovery email,"Click on valid recovery token, enter new password, confirm",Successfully updated password with no errors,High
+TC8,Session Timeout,Login after session expires due to inactivity,Wait 30 minutes without interaction,Automatic log out and return to login page,Medium
+TC9,Success Confirmation,Successful login,User successfully logs in,"Clear confirmation message: ""Login successful"" displayed",Low
+TC10,Page Load Time,Login with valid credentials,"Enter correct username, password, click login button",Login page loads within 2 seconds or less,High
+TC11,Security Incidents,Successful brute force attack attempt,User enters many incorrect passwords,No unauthorized access granted,High
+TC12,Zero Security Incidents,Compliance with security standards,Regularly tested for security vulnerabilities,Zero incidents of successful brute force attacks or unauthorized access,Low
+TC13,Compliant Data Handling,GDPR and CCPA compliance,User data handled according to regulations,Full compliance with legal requirements,High
+TC14,Accessible Design,WCAG 2.1 AA compliant design,"Use screen reader, keyboard navigation",All elements are accessible,Medium
+TC15,Biometric Support,Fingerprint and facial recognition,Test biometric authentication on compatible devices,Successful login with no errors,High
+TC16,Adaptive Authentication,Risk-based authentication based on behavior patterns,Monitor user activity over time,Adjusted security levels according to risk assessment,Medium
+TC17,User Retention Metrics,Enhanced login experience,Increased satisfaction and lower support volume,Improved retention rates with reduced support tickets,High
+TC18,Conversion Rate Improvement,Streamlined onboarding process,Higher conversion from trial to paid subscription,Increased conversion rate,Low
+TC19,A/B Testing for Login,Continuous optimization of login experience,Use VWO's platform for testing variations,Optimal user behavior patterns identified,Medium
+TC20,Compliance Audit,100% compliance with security standards,Regularly undergoes security audits,Full adherence to all audit requirements,High
+TC21,Zero Authentication Issues,Secure login form implementation,No issues in authentication process,Secure and reliable login experience,Low
+TC22,User Satisfaction Score,Achieve 90%+ satisfaction,Survey users on login experience,High user satisfaction scores reported,Medium
+TC23,Load Time Optimization,Sub-2 second page loading time,Monitor load times for all pages,Pages load within target limits,High
+TC24,Support Volume Reduction,Lower support ticket volume,Implement changes to reduce login-related issues,Reduced number of tickets,Low
+TC25,Future Enhancements,Implementation of advanced features,Test biometric and adaptive authentication,Successful integration and operation,Medium
